@@ -34,7 +34,7 @@ spec:
             allowPrivilegeEscalation: false
           livenessProbe:
             httpGet:
-              path: /devops/health
+              path: /actuator/health/liveness
               port: 8081
             initialDelaySeconds: 10
             periodSeconds: 5
@@ -42,7 +42,7 @@ spec:
             failureThreshold: 3
           readinessProbe:
             httpGet:
-              path: /devops/health
+              path: /actuator/health/readiness
               port: 8081
             initialDelaySeconds: 10
             periodSeconds: 5
